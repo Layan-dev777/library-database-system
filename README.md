@@ -1,2 +1,16 @@
-# library-database-system
-A database management system project for a library using SQL, ERD, UML, and normalization techniques.
+# Library Database System
+
+Database project for managing a library system.
+
+## Features
+- Books management
+- Readers management
+- Borrowing system
+- SQL queries
+- UML & ERD diagrams
+- Database normalization
+
+## Tools
+- MySQL
+- SQL
+- UML
